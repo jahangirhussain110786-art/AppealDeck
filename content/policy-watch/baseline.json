@@ -3,7 +3,7 @@
   "sources": {
     "sp-api-changelog": {
       "kind": "feed",
-      "fetchedAt": "2026-12-03T07:00:20.972Z",
+      "fetchedAt": "2026-12-05T15:29:59.652Z",
       "items": [
         {
           "id": "b3c86261-37a6-3e53-b332-3a579a30d168",
@@ -69,7 +69,7 @@
     },
     "seller-announcements": {
       "kind": "feed",
-      "fetchedAt": "2026-12-03T07:00:20.972Z",
+      "fetchedAt": "2026-12-05T15:29:59.652Z",
       "items": [
         {
           "id": "https://www.aboutamazon.com/news/small-business/amazon-seller-central-multichannel-selling-tools",
@@ -135,7 +135,7 @@
     },
     "policy-news": {
       "kind": "feed",
-      "fetchedAt": "2026-12-03T07:00:20.972Z",
+      "fetchedAt": "2026-12-05T15:29:59.652Z",
       "items": [
         {
           "id": "https://www.aboutamazon.com/news/policy-news-views/amazon-pro-bono-report-2026",
@@ -201,8 +201,8 @@
     },
     "sell-pricing": {
       "kind": "text",
-      "fetchedAt": "2026-12-03T07:00:20.972Z",
-      "hash": "sha256:070319b734d6b4802f7b95a0286d94b66ad266077407557f4670d8a66865e32a",
+      "fetchedAt": "2026-12-05T15:29:59.652Z",
+      "hash": "sha256:dce73a1f33acaa475d9d758a8538394ff818a3816d195d7e5e72016a390bffb6",
       "lines": [
         "How much does it cost to sell on Amazon? | Sell on Amazon",
         "Unlock $50K in new seller credits, bonuses, and exclusive benefits. Learn how",
@@ -212,7 +212,8 @@
         "Register as a seller",
         "Review steps for creating a seller account",
         "Find out how to match or create listings",
-        "Understand how to set competitive prices",
+        "Curious about selling?",
+        "Subscribe to learn more.",
         "Fulfill customer orders",
         "Decide on a fulfillment method",
         "Get over $50K in new seller incentives",
@@ -228,6 +229,7 @@
         "Understand costs for optional Amazon services",
         "Get an estimate for a product",
         "Preview selling fees, fulfillment costs, and revenue",
+        "Understand how to set competitive prices",
         "Estimate revenue and fulfillment costs",
         "Calculate fees, costs, and revenue for a product based on fulfillment method.",
         "Not sure where to start? Take our business quiz",
@@ -275,7 +277,8 @@
         "Register as a seller",
         "Review steps for creating a seller account",
         "Find out how to match or create listings",
-        "Understand how to set competitive prices",
+        "Curious about selling?",
+        "Subscribe to learn more.",
         "Fulfill customer orders",
         "Decide on a fulfillment method",
         "Get over $50K in new seller incentives",
@@ -290,6 +293,7 @@
         "Understand costs for optional Amazon services",
         "Get an estimate for a product",
         "Preview selling fees, fulfillment costs, and revenue",
+        "Understand how to set competitive prices",
         "Estimate revenue and fulfillment costs",
         "Calculate fees, costs, and revenue for a product based on fulfillment method.",
         "Build and protect your brand",
@@ -452,11 +456,11 @@
     },
     "sell-blog": {
       "kind": "links",
-      "fetchedAt": "2026-12-03T07:00:20.972Z",
+      "fetchedAt": "2026-12-05T15:29:59.652Z",
       "links": [
         "https://sell.amazon.com/blog/amazon-product-listings",
-        "https://sell.amazon.com/blog/amazon-pricing-strategies",
         "https://sell.amazon.com/blog/fba-vs-fbm",
+        "https://sell.amazon.com/blog/amazon-pricing-strategies",
         "https://sell.amazon.com/blog/amazon-storefront",
         "https://sell.amazon.com/blog/amazon-brand-management",
         "https://sell.amazon.com/blog/sell-new-products",
