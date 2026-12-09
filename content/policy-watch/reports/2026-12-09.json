@@ -1,0 +1,88 @@
+{
+  "generatedAt": "2026-12-09T20:40:48.082Z",
+  "day": "2026-12-09",
+  "sources": [
+    {
+      "id": "sp-api-changelog",
+      "label": "Selling Partner API changelog",
+      "url": "https://developer-docs.amazon.com/sp-api/changelog.rss",
+      "tier": "immediate",
+      "status": "unchanged",
+      "newItems": [],
+      "editedItems": [],
+      "addedLines": [],
+      "removedLines": [],
+      "newLinks": [],
+      "droppedLinks": []
+    },
+    {
+      "id": "seller-announcements",
+      "label": "Amazon news for small business",
+      "url": "https://www.aboutamazon.com/news/small-business/feed",
+      "tier": "immediate",
+      "status": "unchanged",
+      "newItems": [],
+      "editedItems": [],
+      "addedLines": [],
+      "removedLines": [],
+      "newLinks": [],
+      "droppedLinks": []
+    },
+    {
+      "id": "policy-news",
+      "label": "Amazon policy news and views",
+      "url": "https://www.aboutamazon.com/news/policy-news-views/feed",
+      "tier": "digest",
+      "status": "unchanged",
+      "newItems": [],
+      "editedItems": [],
+      "addedLines": [],
+      "removedLines": [],
+      "newLinks": [],
+      "droppedLinks": []
+    },
+    {
+      "id": "sell-pricing",
+      "label": "Sell on Amazon pricing and fees",
+      "url": "https://sell.amazon.com/pricing",
+      "tier": "immediate",
+      "status": "unchanged",
+      "newItems": [],
+      "editedItems": [],
+      "addedLines": [],
+      "removedLines": [],
+      "newLinks": [],
+      "droppedLinks": []
+    },
+    {
+      "id": "sell-blog",
+      "label": "Amazon Selling Partner blog",
+      "url": "https://sell.amazon.com/blog",
+      "tier": "digest",
+      "status": "changed",
+      "newItems": [],
+      "editedItems": [],
+      "addedLines": [],
+      "removedLines": [],
+      "newLinks": [
+        "https://sell.amazon.com/blog/what-is-private-label"
+      ],
+      "droppedLinks": [
+        "https://sell.amazon.com/blog/calculate-profit-margins"
+      ]
+    }
+  ],
+  "policyBrief": {
+    "checkedOn": "2026-10-07",
+    "ageDays": 63,
+    "maxAgeDays": 90,
+    "overdue": false
+  },
+  "playbook": {
+    "oldest": "2026-10-06",
+    "pages": 4,
+    "ageDays": 64,
+    "maxAgeDays": 90,
+    "overdue": false
+  }
+}
