@@ -1,0 +1,93 @@
+{
+  "generatedAt": "2026-12-10T22:28:06.596Z",
+  "day": "2026-12-10",
+  "sources": [
+    {
+      "id": "sp-api-changelog",
+      "label": "Selling Partner API changelog",
+      "url": "https://developer-docs.amazon.com/sp-api/changelog.rss",
+      "tier": "immediate",
+      "status": "changed",
+      "newItems": [
+        {
+          "id": "b0c724da-9e51-39a1-8d0a-c8410081ff8b",
+          "title": "December Updates to Listing Attribute Usage and Enumeration Values",
+          "link": "https://developer-docs.amazon/sp-api/changelog/december-updates-to-listing-attribute-usage-and-enumeration-values",
+          "date": "Wed, 09 Dec 2026 21:18:46 GMT"
+        }
+      ],
+      "editedItems": [],
+      "addedLines": [],
+      "removedLines": [],
+      "newLinks": [],
+      "droppedLinks": []
+    },
+    {
+      "id": "seller-announcements",
+      "label": "Amazon news for small business",
+      "url": "https://www.aboutamazon.com/news/small-business/feed",
+      "tier": "immediate",
+      "status": "unchanged",
+      "newItems": [],
+      "editedItems": [],
+      "addedLines": [],
+      "removedLines": [],
+      "newLinks": [],
+      "droppedLinks": []
+    },
+    {
+      "id": "policy-news",
+      "label": "Amazon policy news and views",
+      "url": "https://www.aboutamazon.com/news/policy-news-views/feed",
+      "tier": "digest",
+      "status": "unchanged",
+      "newItems": [],
+      "editedItems": [],
+      "addedLines": [],
+      "removedLines": [],
+      "newLinks": [],
+      "droppedLinks": []
+    },
+    {
+      "id": "sell-pricing",
+      "label": "Sell on Amazon pricing and fees",
+      "url": "https://sell.amazon.com/pricing",
+      "tier": "immediate",
+      "status": "changed",
+      "newItems": [],
+      "editedItems": [],
+      "addedLines": [
+        "The information you provide is subject to the Amazon Privacy Notice ."
+      ],
+      "removedLines": [],
+      "newLinks": [],
+      "droppedLinks": []
+    },
+    {
+      "id": "sell-blog",
+      "label": "Amazon Selling Partner blog",
+      "url": "https://sell.amazon.com/blog",
+      "tier": "digest",
+      "status": "unchanged",
+      "newItems": [],
+      "editedItems": [],
+      "addedLines": [],
+      "removedLines": [],
+      "newLinks": [],
+      "droppedLinks": []
+    }
+  ],
+  "policyBrief": {
+    "checkedOn": "2026-10-07",
+    "ageDays": 64,
+    "maxAgeDays": 90,
+    "overdue": false
+  },
+  "playbook": {
+    "oldest": "2026-10-06",
+    "pages": 4,
+    "ageDays": 65,
+    "maxAgeDays": 90,
+    "overdue": false
+  }
+}
