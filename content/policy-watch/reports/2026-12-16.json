@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:12:36.468Z",
+  "generatedAt": "2026-12-16T17:02:54.780Z",
   "day": "2026-12-16",
   "sources": [
     {
@@ -33,15 +33,8 @@
       "label": "Amazon policy news and views",
       "url": "https://www.aboutamazon.com/news/policy-news-views/feed",
       "tier": "digest",
-      "status": "changed",
-      "newItems": [
-        {
-          "id": "https://www.aboutamazon.com/news/policy-news-views/nyc-delivery-protection-act-amazon",
-          "title": "New York City and the Delivery Protection Act",
-          "link": "https://www.aboutamazon.com/news/policy-news-views/nyc-delivery-protection-act-amazon?utm_source=rss",
-          "date": "Tue, 15 Dec 2026 20:54:12 GMT"
-        }
-      ],
+      "status": "unchanged",
+      "newItems": [],
       "editedItems": [],
       "addedLines": [],
       "removedLines": [],
@@ -53,11 +46,16 @@
       "label": "Sell on Amazon pricing and fees",
       "url": "https://sell.amazon.com/pricing",
       "tier": "immediate",
-      "status": "unchanged",
+      "status": "changed",
       "newItems": [],
       "editedItems": [],
       "addedLines": [],
-      "removedLines": [],
+      "removedLines": [
+        "Curious about selling?",
+        "Subscribe to learn more.",
+        "Curious about selling?",
+        "Subscribe to learn more."
+      ],
       "newLinks": [],
       "droppedLinks": []
     },
